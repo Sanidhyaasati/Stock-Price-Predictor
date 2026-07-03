@@ -41,17 +41,24 @@ A machine learning + deep learning project that predicts stock prices using **LS
 
 ## ⚙️ How to Run
 
-1. **Install dependencies**
+1. **Clone or Download this repo**
+   ```bash
+   git clone https://github.com/yourusername/stock-price-predictor
+   cd stock-price-predictor
+   ```
+   > Or click **Code → Download ZIP** on GitHub and extract it
+
+2. **Install dependencies**
    ```bash
    pip install -r requirements.txt
    ```
 
-2. **Run the app**
+3. **Run the app**
    ```bash
-   streamlit run app.py
+   python -m streamlit run app.py
    ```
 
-3. **Open browser** → `http://localhost:8501`
+4. **Open browser** → `http://localhost:8501`
 
 ---
 
