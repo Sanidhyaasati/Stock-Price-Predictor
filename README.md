@@ -57,7 +57,20 @@ A machine learning + deep learning project that predicts stock prices using **LS
 
 ## 📸 Screenshots
 
-*(Add your screenshots here after running the app)*
+### 🖥️ App Overview – Key Statistics
+![App Overview](ss/Screenshot%202026-07-03%20171725.png)
+
+### 📉 Closing Price with Moving Averages
+![Moving Averages](ss/newplot.png)
+
+### 🕯️ Candlestick Chart
+![Candlestick](ss/newplot%20(1).png)
+
+### 📊 Daily Return Distribution
+![Daily Returns](ss/newplot%20(2).png)
+
+### 📦 Trading Volume
+![Volume](ss/newplot%20(3).png)
 
 ---
 
