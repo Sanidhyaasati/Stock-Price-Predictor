@@ -43,7 +43,7 @@ A machine learning + deep learning project that predicts stock prices using **LS
 
 1. **Clone or Download this repo**
    ```bash
-   git clone https://github.com/yourusername/stock-price-predictor
+   git clone https://github.com/Sanidhyaasati/stock-price-predictor
    cd stock-price-predictor
    ```
    > Or click **Code → Download ZIP** on GitHub and extract it
